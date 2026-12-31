@@ -76,7 +76,7 @@ SKILLS = [  # (name, regex, points)
 ]
 CORE_TITLE_RE = re.compile(r'\b(dev\s*-?\s*ops|sre|site\s+reliability|platform\s+engineer|cloud\s+engineer|'
                            r'infrastructure\s+engineer|kubernetes|linux\s+(admin|administrator|engineer))\b', re.I)
-MAX_EXP_KEEP = 4          # minimum stated experience above this -> dropped
+MAX_EXP_KEEP = 4 to 6         # minimum stated experience above this -> dropped
 EXP_RE = re.compile(r'(\d{1,2}(?:\.\d)?)\s*\+?\s*(?:(?:-|–|—|to)\s*(\d{1,2}(?:\.\d)?)\s*\+?\s*)?'
                     r'(?:years?|yrs?)\b', re.I)
 
